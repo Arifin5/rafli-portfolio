@@ -49,9 +49,9 @@ export default function Hero() {
             </Link>
 
             <a
-              href="/cv/rafli-cv.pdf"
+              href="/cv/cv-mohammad-rafli-arifin.pdf"
               download
-              className="flex items-center gap-2 rounded-full border border-[var(--border)] px-7 py-4 text-sm font-semibold transition hover:border-blue-500"
+              className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 font-semibold text-white transition hover:-translate-y-1 hover:bg-blue-700"
             >
               Download CV
               <Download size={18} />
