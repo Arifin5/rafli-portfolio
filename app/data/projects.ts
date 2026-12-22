@@ -17,7 +17,7 @@ export const projects: Project[] = [
     description:
       "A Data Center Operations Monitoring application designed to manage operational findings, shift handovers, reminders, and daily activities through a centralized mobile platform.",
     technologies: ["React Native", "Expo", "TypeScript", "Supabase"],
-    status: "In Development",
+    status: "Production",
     functions: [
       "Monitoring dan pencatatan temuan operasional Data Center.",
       "Pengelolaan serah terima shift antar tim.",
@@ -62,7 +62,7 @@ export const projects: Project[] = [
       "Electronic Lock",
       "Embedded System",
     ],
-    status: "Prototype",
+    status: "Project",
     functions: [
       "Mengimplementasikan sistem keamanan berlapis.",
       "Mengontrol akses pembukaan brankas.",
@@ -84,7 +84,7 @@ export const projects: Project[] = [
       "Fingerprint Sensor",
       "IoT",
     ],
-    status: "Prototype",
+    status: "Project",
     functions: [
       "Menerapkan autentikasi menggunakan PIN.",
       "Menggunakan fingerprint sebagai lapisan keamanan tambahan.",
@@ -133,7 +133,7 @@ export const projects: Project[] = [
       "Contactor",
       "Mobile Monitoring",
     ],
-    status: "Prototype",
+    status: "Project",
     functions: [
       "Monitoring parameter kelistrikan pada panel.",
       "Pemantauan konsumsi energi listrik.",
